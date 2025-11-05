@@ -1,0 +1,131 @@
+body{
+    background-color: #dfddd1;
+    transition: background-color 300ms ease-in-out 0s;
+    padding: 10px;
+}
+
+#name{
+    background-color: #9fb878;   
+    color: #fcfbc7;
+    border: 5px #47622a solid;
+    padding: 15px;
+    text-align: center;
+    text-shadow: 3px 3px 6px #374426, 2px 2px 4px #273810;
+    letter-spacing: 1.5px;
+}
+h3{
+    color: #374426;
+    text-align: center;
+}
+
+nav{
+    padding: 20px;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    border-bottom: #47622a solid 5px;
+}
+nav a{
+    color: #47622a;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    color: #9fb878;
+    cursor: pointer;
+}
+
+
+#xyz{
+    display: flex;
+    padding: 10px;
+}
+#abc, #def{
+    padding: 5px;
+    border: #799851 solid 3px;
+    color: #9fb878;
+}
+#abc{
+    height: 500px;
+    width: 800px;
+}
+#def{
+    height: 500px;
+    width: 500px;
+    margin-left: 10px;
+}
+#list{
+    margin-top: 25px; 
+    margin-left: auto;
+    margin-right: auto;
+    height: 500px;
+    width: 750px;
+    color: #47622a;
+    border-style: dashed;
+}
+section{
+    display: flex;
+}
+
+button{
+    display: flex;
+}
+
+footer{
+    border: #9fb878 5px dotted;
+    padding: 10px;
+    margin-top: 15px;
+    text-align: center;
+    color: #374426;
+    font-weight: bold;    
+}
+
+#contactList{
+    text-align: center;
+    padding: 5px;
+}
+#contactList li{
+    list-style-type: none;
+    color: #273810;
+}
+#contactList img{
+    width: 50px;
+    height: 50px;
+}
+
+.dark-mode {
+    background-color: #0f0005;
+    transition: background-color 250ms ease-in-out 0s;
+    #name{
+        background-color: #de3871;
+        color:#fac6e3;
+        border: 5px #9e0232 solid;
+    }
+    h1, h2{
+        text-shadow: 3px 3px 6px #d3004a, 2px 2px 4px #750029;
+    }
+    h3{
+        color: #9e0232;
+    }
+    nav{
+        border-bottom: #de3871 solid 5px;
+    }
+    nav a{
+        color: #de3871;
+    }
+    nav a:hover{
+        color:#fc89c3;
+    }
+    #abc, #def{
+        border: #de3871 solid 3px;
+        color:#fc89c3;
+    }
+    footer{
+        border: #de3871 5px dotted;
+        color:#750029;
+    }
+    #contactList li{
+        color: #750029;
+    }
+ 
+}

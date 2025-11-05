@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, intial-scale=1.0"/>
+        <title>Info</title>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            body {
+                font-family: "Audiowide", sans-serif;
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav>
+            <a href="index.html" alt="page">Homepage</a>
+            <a href="skills.html" alt="page">Skills</a>
+            <a href="projects.html" alt="page">Projects</a>
+            <a href="#">Contact</a>
+            <button onclick="darkMode()"><img src=""></button>
+            <script>
+                function darkMode(){
+                    var element = document.body;
+                    element.classList.toggle("dark-mode");
+                }
+            </script>
+        </nav>
+        <div id="contactList">
+            <h3 id="">Where to contact me!</h3>
+            <ul>
+                <li><a href="https://github.com/gracielamv"><img src="images/github-logo.png" alt="GitHub"></a></li>
+                <li><a href="graciela_mendoza@stu.indianhills.edu">graciela_mendoza@stu.indianhills.edu</a></li>
+                <li>Phone Number: </li>
+            </ul>
+        </div>
+    </body>
+
+</html>

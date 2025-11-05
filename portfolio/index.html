@@ -1,0 +1,54 @@
+<!-- homepage / main -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, intial-scale=1.0"/>
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide">
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            body {
+                font-family: "Audiowide", sans-serif;
+            }
+        </style>
+    </head>
+    <body>
+        <header id="name">
+            <h1>Graciela Mendoza-Vazquez</h1>
+            <h2>Portfolio</h2>
+        </header>
+
+        <nav>
+            <a href="#" alt="page">Home</a>
+            <a href="skills.html" alt="page">Skills</a>
+            <a href="projects.html" alt="page">Projects</a>
+            <a href="contact.html" alt="page">Contact</a>    
+            <!-- Have not figured out how to keep the dark mode consitent across pages-->
+            <!-- later me problem -->
+            <button onclick="darkMode()"><img src=""></button>
+            <script>
+                function darkMode(){
+                    var element = document.body;
+                    element.classList.toggle("dark-mode");
+                }
+            </script>        
+        </nav> 
+
+        <h3>About Me</h3>
+        <section class="xyz">
+            <div id="abc">
+                <img src="#">
+                <p>Hi this is...</p>
+            </div>
+            <div id="def">
+                <ul>
+                    <li>Words</li>
+                    <li>More words...</li>
+                </ul>
+            </div>
+        </section>
+        <footer>
+            <p>Portfolio !!!</p>
+        </footer>
+    </body>
+</html>
